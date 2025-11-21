@@ -1,0 +1,34 @@
+{
+  "mobiles": [
+    {
+      "brand": "iPhone",
+      "model": "  17 Pro",
+      "price": "45000",
+      "storage": 512,
+      "color": "Black",
+      "inStock": true,
+      "imageUrl": "https://m.media-amazon.com/images/I/71nvkHnPpZL._AC_UY327_FMwebp_QL65_.jpg",
+      "id": "1"
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S25",
+      "price": "140000",
+      "storage": 256,
+      "color": "violet",
+      "inStock": true,
+      "imageUrl": "https://m.media-amazon.com/images/I/71-d7XDbhIL._AC_UY327_FMwebp_QL65_.jpg",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "brand": "Vivo",
+      "model": "  v50",
+      "price": "80000",
+      "storage": 256,
+      "color": "red",
+      "inStock": true,
+      "imageUrl": "https://m.media-amazon.com/images/I/71m7OmKyA5L._SX679_.jpg"
+    }
+  ]
+}
